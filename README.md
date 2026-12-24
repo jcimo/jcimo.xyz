@@ -1,7 +1,7 @@
-# [jcimo.xyz](http://jcimo.xyz)
+# [jcimo.xyz](https://jcimo.xyz)
 ###### Personal Website
 ---
-View online at [jcimo.xyz](http://jcimo.xyz).
+View online at [jcimo.xyz](https://jcimo.xyz).
 
 ###### Libraries Used:
-- [Font Awesome](http://fontawesome.io)
+- [Font Awesome](https://fontawesome.com)

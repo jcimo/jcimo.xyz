@@ -35,7 +35,6 @@ a:hover {
 }
 
 .container {
-    background: ;
     padding-top: 50px;
     padding-left: 20px;
     padding-right: 20px;
@@ -46,7 +45,6 @@ a:hover {
 .header {
     width: 100%;
     height: 25px;
-    float: top;
     margin: 0px;
 }
 
